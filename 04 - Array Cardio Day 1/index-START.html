@@ -95,6 +95,16 @@
     // Sum up the instances of each of these
     const data = ['car', 'car', 'truck', 'truck', 'bike', 'walk', 'car', 'van', 'bike', 'walk', 'car', 'van', 'car', 'truck' ];
 
+    // Start from an empty object and count each word under its own key.
+    const transportTally = data.reduce((tally, item) => {
+      if (!tally[item]) {
+        tally[item] = 0;
+      }
+      tally[item]++;
+      return tally;
+    }, {});
+    console.log(transportTally);
+
   </script>
 </body>
 </html>
