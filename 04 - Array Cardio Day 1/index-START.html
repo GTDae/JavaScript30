@@ -72,6 +72,13 @@
 
     // 6. create a list of Boulevards in Paris that contain 'de' anywhere in the name
     // https://en.wikipedia.org/wiki/Category:Boulevards_in_Paris
+    // This one runs in the browser console on the Wikipedia page itself, so it stays commented out here.
+    // querySelectorAll gives back a NodeList, which has no map. Array.from turns it into a real array first.
+    // const category = document.querySelector('.mw-category');
+    // const links = Array.from(category.querySelectorAll('a'));
+    // const boulevardsWithDe = links
+    //   .map((link) => link.textContent)
+    //   .filter((streetName) => streetName.includes('de'));
 
 
     // 7. sort Exercise
