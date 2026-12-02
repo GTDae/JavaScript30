@@ -62,6 +62,13 @@
     console.log(totalYearsLived);
 
     // 5. Sort the inventors by years lived
+    // Longest life first, so the second inventor's lifespan goes on the left of the subtraction.
+    const sortedByYearsLived = inventors.sort((a, b) => {
+      const yearsLivedA = a.passed - a.year;
+      const yearsLivedB = b.passed - b.year;
+      return yearsLivedB - yearsLivedA;
+    });
+    console.table(sortedByYearsLived);
 
     // 6. create a list of Boulevards in Paris that contain 'de' anywhere in the name
     // https://en.wikipedia.org/wiki/Category:Boulevards_in_Paris
