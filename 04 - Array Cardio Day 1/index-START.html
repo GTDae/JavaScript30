@@ -83,6 +83,13 @@
 
     // 7. sort Exercise
     // Sort the people alphabetically by last name
+    // Each entry looks like 'Last, First', so split on the comma and compare the first part.
+    const sortedByLastName = people.sort((personA, personB) => {
+      const [lastNameA] = personA.split(', ');
+      const [lastNameB] = personB.split(', ');
+      return lastNameA > lastNameB ? 1 : -1;
+    });
+    console.log(sortedByLastName);
 
     // 8. Reduce Exercise
     // Sum up the instances of each of these
