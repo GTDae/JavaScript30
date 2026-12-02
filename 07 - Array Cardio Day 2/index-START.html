@@ -47,6 +47,13 @@
     const commentIndex = comments.findIndex((comment) => comment.id === COMMENT_ID);
     console.log(commentIndex);
     // delete the comment with the ID of 823423
+    // slice and spread build a new array without the comment and leave the original untouched.
+    // comments.splice(commentIndex, 1) would do the same job by changing the original array.
+    const remainingComments = [
+      ...comments.slice(0, commentIndex),
+      ...comments.slice(commentIndex + 1),
+    ];
+    console.table(remainingComments);
 
   </script>
 </body>
